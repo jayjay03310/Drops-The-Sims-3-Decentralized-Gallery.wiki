@@ -13,7 +13,6 @@ You can mix and match two types of links in the same file:
 Static Links (Direct File Links): These are links that end with a file extension like .package, .Sims3Pack, .zip, or .rar. Drops will add each of these directly to the download list.
 
 https://some-site.com/downloads/my-hair.package
-https://another-site.com/files/awesome-lot.Sims3Pack
 
 Dynamic Links (Directory Links): This is a link to a webpage or folder index that lists your files. Drops will visit this page and automatically find all compatible files for you. This is perfect for creators who frequently update a single folder with new content.
 
