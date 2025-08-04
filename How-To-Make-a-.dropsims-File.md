@@ -1,6 +1,9 @@
 How to Create Your Own .dropsims File (It's Easy!)
 Creating a .dropsims file is incredibly simple. You don't need any special software, just a basic text editor like Notepad (on Windows) or TextEdit (on Mac/Linux).
 
+***
+
+
 Step 1: Create a Text File
 Open your text editor and simply paste the links you want to share, with one link per line.
 
